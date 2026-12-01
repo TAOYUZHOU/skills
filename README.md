@@ -17,6 +17,12 @@ For more information, check out:
 
 示例：“使用 `$agent-cost-control` 执行本次长实验；未完成时由执行器等待，合格、失败或超时再返回主代理。”
 
+## 面向新听众的技术分享
+
+[plain-language-tech-share](skills/plain-language-tech-share/SKILL.md) 用于跨团队技术分享、阶段汇报和研究结果解读。先用一个能复述的结果和例子建立上下文，再用简明图表解释技术决策。保留基线、适用范围和证据链接。
+
+示例：“用 `$plain-language-tech-share` 将这组研究结果写成给第一次听说项目的同事看的分享。”
+
 ## HARP 长时行为轨迹分析
 
 [harp-run-atlas](skills/harp-run-atlas/SKILL.md) 用于**总结和分析 agent 的长时行为轨迹**。它将 HARP 的计划依赖（Plan DAG）、计划内策略尝试（Strategy Tree）与审阅、交付证据整理成离线交互图谱。读者可以逐步展开，了解 agent 为什么改换方法、一次重试解决了什么、哪些结果仍然待定。适用于 DOE、CV 等研究工作区的运行复盘与跨案例比较。

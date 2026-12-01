@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plain-language Technical Sharing"
+  short_description: "Make technical results clear to new readers"
+  default_prompt: "Use $plain-language-tech-share to turn these results into a clear, evidence-led technical share."
