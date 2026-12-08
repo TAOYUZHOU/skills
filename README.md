@@ -11,7 +11,7 @@ For more information, check out:
 
 ## 用命题指导研究与开发
 
-[proposition-driven-research](skills/proposition-driven-research/SKILL.md) 让规划者和执行者各自从原始需求识别成立条件，按证据区分条件保证与实测结果。出现异常时，沿结论、前提和算子输入找到可复现的反例或缺失证据。
+[proposition-driven-research](skills/proposition-driven-research/SKILL.md) 让规划者和执行者各自从原始需求识别成立条件，按证据区分条件保证与实测结果。出现异常时，沿结论、前提和算子输入找到可复现的反例或缺失证据。需要机器复核时，分别编码支持和反驳，保留未知与冲突，并限定形式证明的可信范围。
 
 示例请求：“用 `$proposition-driven-research` 检查这个分配算法在什么条件下成立，并设计一个能区分候选遗漏和打分错误的对照。”
 
