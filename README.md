@@ -9,6 +9,12 @@ For more information, check out:
 - [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
 - [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 
+## 用命题指导研究与开发
+
+[proposition-driven-research](skills/proposition-driven-research/SKILL.md) 让规划者和执行者各自从原始需求识别成立条件，按证据区分条件保证与实测结果。出现异常时，沿结论、前提和算子输入找到可复现的反例或缺失证据。
+
+示例请求：“用 `$proposition-driven-research` 检查这个分配算法在什么条件下成立，并设计一个能区分候选遗漏和打分错误的对照。”
+
 ## Agent 成本节约
 
 [agent-cost-control](skills/agent-cost-control/SKILL.md) 约束长任务的模型轮询与子代理浪费：禁止 Astra 子代理、两次状态无变化后退出模型轮询、每个作业唯一监控者、执行层定时检查、可靠恢复回执，以及有明确边界的独立审查。
