@@ -1,0 +1,4 @@
+interface:
+  display_name: "陶昱州工作周报"
+  short_description: "从服务器对话、GitHub 和实验验收整理个人工作周报，正文证据分离"
+  default_prompt: "使用 $write-weekly-report 汇总指定期间我的工作进展，核查 SSH、GitHub 与验收产物，按研究方向输出可直接粘贴的 Mind 综述，每项成果一段，加粗结论首句。按请求整理飞书详稿和独立 Markdown 证据。"

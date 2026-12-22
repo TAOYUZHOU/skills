@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书工作汇报"
+  short_description: "以用户身份整理个人成果、易读飞书正文和独立证据，支持周报与阶段报告"
+  default_prompt: "使用 $feishu-work-report 核查指定期间的个人工作，生成易读汇报和本地证据，并按已授权的目标创建或更新飞书文档。"
